@@ -349,7 +349,182 @@
         </div>
       </section>
 
-      <section class="section section--alt" id="pricing"></section>
+      <!-- Тарифы -->
+      <section class="section section--alt" id="pricing">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">
+              Прозрачные тарифы под масштаб бизнеса
+            </h2>
+            <p class="section__subtitle">
+              Начните с 14 дней бесплатного доступа к любому тарифу. Сменить
+              план можно в любой момент.
+            </p>
+
+            <!-- Переключатель Месяц / Год -->
+            <div
+              class="billing-toggle"
+              role="group"
+              aria-label="Выбор периода оплаты"
+            >
+              <span
+                class="billing-toggle__label is-active"
+                data-period-label="monthly"
+                >Помесячно</span
+              >
+              <button
+                class="billing-toggle__switch"
+                id="billing-switch"
+                type="button"
+                role="switch"
+                aria-checked="false"
+                aria-label="Переключить на годовую оплату со скидкой 20%"
+              >
+                <span class="billing-toggle__thumb"></span>
+              </button>
+              <span class="billing-toggle__label" data-period-label="yearly">
+                На год <span class="billing-toggle__badge">-20%</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Тариф 1: Старт -->
+            <article class="pricing-card">
+              <div class="pricing-card__header">
+                <h3 class="pricing-card__name">Старт</h3>
+                <p class="pricing-card__desc">
+                  Для частных мастеров и начинающих студий
+                </p>
+              </div>
+
+              <div class="pricing-card__price-box">
+                <div class="pricing-card__price">
+                  <span
+                    class="pricing-card__amount"
+                    data-monthly="1 490"
+                    data-yearly="1 190"
+                    >1 490</span
+                  >
+                  <span class="pricing-card__currency">₽ / мес</span>
+                </div>
+                <span
+                  class="pricing-card__note"
+                  data-note-monthly="При оплате раз в месяц"
+                  data-note-yearly="14 280 ₽ при оплате за год"
+                >
+                  При оплате раз в месяц
+                </span>
+              </div>
+
+              <ul class="pricing-card__features">
+                <li>До 2 сотрудников в расписании</li>
+                <li>Онлайн-запись через ссылку и виджет</li>
+                <li>Уведомления клиентам в Telegram</li>
+                <li>База клиентов и история визитов</li>
+                <li class="is-disabled">Аналитика и финансовые отчёты</li>
+              </ul>
+
+              <a
+                href="#contact"
+                class="btn btn--outline pricing-card__btn"
+                data-plan="Старт"
+                >Выбрать Старт</a
+              >
+            </article>
+
+            <!-- Тариф 2: Бизнес (Популярный) -->
+            <article class="pricing-card pricing-card--featured">
+              <span class="pricing-card__badge">Популярный выбор</span>
+              <div class="pricing-card__header">
+                <h3 class="pricing-card__name">Бизнес</h3>
+                <p class="pricing-card__desc">
+                  Для салонов, клиник и сервисов с командой
+                </p>
+              </div>
+
+              <div class="pricing-card__price-box">
+                <div class="pricing-card__price">
+                  <span
+                    class="pricing-card__amount"
+                    data-monthly="3 490"
+                    data-yearly="2 790"
+                    >3 490</span
+                  >
+                  <span class="pricing-card__currency">₽ / мес</span>
+                </div>
+                <span
+                  class="pricing-card__note"
+                  data-note-monthly="При оплате раз в месяц"
+                  data-note-yearly="33 480 ₽ при оплате за год"
+                >
+                  При оплате раз в месяц
+                </span>
+              </div>
+
+              <ul class="pricing-card__features">
+                <li>До 10 сотрудников в расписании</li>
+                <li>Напоминания в Telegram, WhatsApp и SMS</li>
+                <li>Онлайн-оплата, предоплата и СБП</li>
+                <li>Финансовая аналитика и расчёт зарплат</li>
+                <li>Автоматический сбор отзывов на карты</li>
+              </ul>
+
+              <a
+                href="#contact"
+                class="btn btn--primary pricing-card__btn"
+                data-plan="Бизнес"
+                >Попробовать бесплатно</a
+              >
+            </article>
+
+            <!-- Тариф 3: Сеть -->
+            <article class="pricing-card">
+              <div class="pricing-card__header">
+                <h3 class="pricing-card__name">Сеть</h3>
+                <p class="pricing-card__desc">
+                  Для сетей филиалов и крупных центров
+                </p>
+              </div>
+
+              <div class="pricing-card__price-box">
+                <div class="pricing-card__price">
+                  <span
+                    class="pricing-card__amount"
+                    data-monthly="6 990"
+                    data-yearly="5 590"
+                    >6 990</span
+                  >
+                  <span class="pricing-card__currency">₽ / мес</span>
+                </div>
+                <span
+                  class="pricing-card__note"
+                  data-note-monthly="При оплате раз в месяц"
+                  data-note-yearly="67 080 ₽ при оплате за год"
+                >
+                  При оплате раз в месяц
+                </span>
+              </div>
+
+              <ul class="pricing-card__features">
+                <li>Безлимит сотрудников и до 5 филиалов</li>
+                <li>Единая база и сквозная аналитика сети</li>
+                <li>Открытый API и интеграция с 1С / AmoCRM</li>
+                <li>Гибкие права доступа для управляющих</li>
+                <li>Персональный менеджер и перенос базы</li>
+              </ul>
+
+              <a
+                href="#contact"
+                class="btn btn--outline pricing-card__btn"
+                data-plan="Сеть"
+                >Выбрать Сеть</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="section" id="testimonials"></section>
       <section class="section section--alt" id="contact"></section>
     </main>
