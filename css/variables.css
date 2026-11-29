@@ -1,0 +1,39 @@
+:root {
+  /* Цветовая палитра */
+  --color-primary: #2563eb; /* Акцентный синий (доверие, технологии) */
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #eff6ff;
+
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8fafc; /* Светлый фон для чередования секций */
+  --color-surface: #ffffff; /* Фон карточек */
+
+  --color-text: #0f172a; /* Основной темный текст */
+  --color-text-muted: #475569; /* Второстепенный текст */
+  --color-border: #e2e8f0;
+  --color-success: #10b981;
+  --color-error: #ef4444;
+
+  /* Типографика */
+  --font-main:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --fs-sm: 0.875rem; /* 14px */
+  --fs-base: 1rem; /* 16px */
+  --fs-lg: 1.125rem; /* 18px */
+  --fs-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --fs-h2: clamp(1.75rem, 3.5vw, 2.5rem);
+  --fs-h1: clamp(2.25rem, 5vw, 3.5rem);
+
+  /* Отступы и сетка */
+  --container-max: 1200px;
+  --container-padding: 1.25rem; /* 20px */
+  --section-py: clamp(3.5rem, 8vw, 6rem);
+
+  /* Оформление */
+  --radius-sm: 0.5rem; /* 8px */
+  --radius-md: 0.75rem; /* 12px */
+  --radius-lg: 1.25rem; /* 20px */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  --transition: 0.25s ease;
+}
