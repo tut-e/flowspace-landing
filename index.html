@@ -10,10 +10,10 @@
     <title>FlowSpace — Умная система записи и управления клиентами</title>
 
     <!-- Шрифт Inter -->
-    <link rel="preconnect" href="https://googleapis.com" />
-    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
@@ -21,32 +21,174 @@
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/sections.css" />
   </head>
   <body>
-    <!-- Header будет здесь -->
-    <header class="header" id="header"></header>
+    <!-- Шапка сайта -->
+    <header class="header" id="header">
+      <div class="container header__container">
+        <a href="#" class="logo" aria-label="FlowSpace — На главную">
+          <svg
+            class="logo__icon"
+            width="28"
+            height="28"
+            viewBox="0 0 28 28"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="28" height="28" rx="8" fill="#2563EB" />
+            <path
+              d="M8 14.5L12 18.5L20 10.5"
+              stroke="white"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="logo__text">FlowSpace</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a href="#features" class="nav__link">Преимущества</a></li>
+            <li><a href="#pricing" class="nav__link">Тарифы</a></li>
+            <li><a href="#testimonials" class="nav__link">Отзывы</a></li>
+            <li><a href="#contact" class="nav__link">Контакты</a></li>
+          </ul>
+          <a href="#contact" class="btn btn--primary nav__cta"
+            >Попробовать бесплатно</a
+          >
+        </nav>
+
+        <button
+          class="burger"
+          id="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </header>
 
     <main>
       <!-- Hero-секция -->
-      <section class="hero" id="hero"></section>
+      <section class="hero" id="hero">
+        <div class="container hero__container">
+          <!-- Левая колонка: Оффер -->
+          <div class="hero__content">
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              Автоматизация для студий, клиник и сервисов
+            </div>
 
-      <!-- Преимущества -->
+            <h1 class="hero__title">
+              Онлайн-запись и CRM, которые экономят
+              <span class="text-accent">до 12 часов</span> в неделю
+            </h1>
+
+            <p class="hero__subtitle">
+              Переведите клиентов из мессенджеров и таблиц в единое расписание.
+              Автоматические напоминания в Telegram и WhatsApp снижают неявки на
+              40%.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#contact" class="btn btn--primary"
+                >Начать 14 дней бесплатно</a
+              >
+              <a href="#features" class="btn btn--outline">Как это работает</a>
+            </div>
+
+            <div class="hero__trust">
+              <span>✓ Без привязки карты</span>
+              <span>✓ Настройка за 10 минут</span>
+            </div>
+          </div>
+
+          <!-- Правая колонка: UI-мок интерфейса -->
+          <div class="hero__visual" aria-hidden="true">
+            <div class="mockup">
+              <div class="mockup__header">
+                <div class="mockup__dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="mockup__title"
+                  >Расписание на сегодня • 29 нояб.</span
+                >
+              </div>
+
+              <div class="mockup__body">
+                <div class="mockup__stat">
+                  <div>
+                    <span class="mockup__stat-label">Выручка за день</span>
+                    <strong class="mockup__stat-value">48 500 ₽</strong>
+                  </div>
+                  <span class="mockup__stat-trend">+18% к прошлой нед.</span>
+                </div>
+
+                <div class="mockup__list">
+                  <div class="mockup__item">
+                    <span class="mockup__time">10:00</span>
+                    <div class="mockup__info">
+                      <strong>Анна Смирнова</strong>
+                      <span>Комплексный уход • Мастер Елена</span>
+                    </div>
+                    <span class="mockup__status mockup__status--done"
+                      >Оплачено</span
+                    >
+                  </div>
+
+                  <div class="mockup__item mockup__item--active">
+                    <span class="mockup__time">12:30</span>
+                    <div class="mockup__info">
+                      <strong>Дмитрий Волков</strong>
+                      <span>Стрижка + укладка • Топ-мастер</span>
+                    </div>
+                    <span class="mockup__status mockup__status--now"
+                      >Идёт визит</span
+                    >
+                  </div>
+
+                  <div class="mockup__item">
+                    <span class="mockup__time">15:00</span>
+                    <div class="mockup__info">
+                      <strong>Мария Соколова</strong>
+                      <span>Консультация • Онлайн-запись</span>
+                    </div>
+                    <span class="mockup__status mockup__status--wait"
+                      >Подтверждено</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Всплывающая карточка уведомления -->
+              <div class="mockup__toast">
+                <div class="mockup__toast-icon">💬</div>
+                <div>
+                  <strong>Напоминание отправлено</strong>
+                  <span>Клиент подтвердил визит на 15:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Остальные секции добавим далее -->
       <section class="section" id="features"></section>
-
-      <!-- Тарифы -->
       <section class="section section--alt" id="pricing"></section>
-
-      <!-- Отзывы -->
       <section class="section" id="testimonials"></section>
-
-      <!-- Форма обратной связи -->
       <section class="section section--alt" id="contact"></section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer" id="footer"></footer>
 
-    <!-- Скрипты -->
     <script type="module" src="js/main.js"></script>
   </body>
 </html>
