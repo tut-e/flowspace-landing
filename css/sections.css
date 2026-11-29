@@ -41,6 +41,7 @@
 
 #nav.is-open {
   transform: translateX(0);
+  inset: auto;
 
   display: flex;
   flex-direction: column;
