@@ -525,7 +525,176 @@
         </div>
       </section>
 
-      <section class="section" id="testimonials"></section>
+      <!-- Отзывы -->
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="testimonials-header">
+            <div class="testimonials-header__text">
+              <h2 class="section__title">Нам доверяют более 1 200 компаний</h2>
+              <p class="section__subtitle">
+                Реальные истории владельцев студий, клиник и сервисов, которые
+                уже перевели запись в FlowSpace.
+              </p>
+            </div>
+
+            <!-- Кнопки управления слайдером -->
+            <div class="slider-controls">
+              <button
+                class="slider-btn"
+                id="testimonials-prev"
+                type="button"
+                aria-label="Предыдущий отзыв"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button
+                class="slider-btn"
+                id="testimonials-next"
+                type="button"
+                aria-label="Следующий отзыв"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Лента отзывов -->
+          <div class="testimonials-track" id="testimonials-track">
+            <!-- Отзыв 1 -->
+            <article class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="Оценка 5 из 5">
+                ★★★★★
+              </div>
+              <blockquote class="testimonial-card__quote">
+                «Раньше администратор тратил по 3 часа в день на переписку в
+                мессенджерах и обзвон клиентов. После подключения FlowSpace 70%
+                записей приходят ночью сами, а неявки упали почти до нуля».
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div
+                  class="testimonial-card__avatar"
+                  style="background-color: #dbeafe; color: #1d4ed8"
+                >
+                  АК
+                </div>
+                <div>
+                  <strong class="testimonial-card__name"
+                    >Алексей Ковалёв</strong
+                  >
+                  <span class="testimonial-card__role"
+                    >Владелец сети барбершопов «Бритва»</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 2 -->
+            <article class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="Оценка 5 из 5">
+                ★★★★★
+              </div>
+              <blockquote class="testimonial-card__quote">
+                «Очень выручает предоплата по СБП и автоматический сбор отзывов.
+                За три месяца рейтинг нашей клиники на Яндекс Картах вырос с 4.4
+                до 4.9, а выручка увеличилась на 24%».
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div
+                  class="testimonial-card__avatar"
+                  style="background-color: #dcfce7; color: #15803d"
+                >
+                  ЕМ
+                </div>
+                <div>
+                  <strong class="testimonial-card__name">Елена Морозова</strong>
+                  <span class="testimonial-card__role"
+                    >Управляющая косметологией «Aura»</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 3 -->
+            <article class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="Оценка 5 из 5">
+                ★★★★★
+              </div>
+              <blockquote class="testimonial-card__quote">
+                «Перешли с громоздкой старой CRM за один вечер — менеджер
+                бесплатно перенёс всю нашу базу на 4 000 клиентов. Интерфейс
+                настолько простой, что мастера разобрались за 10 минут».
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div
+                  class="testimonial-card__avatar"
+                  style="background-color: #fef3c7; color: #b45309"
+                >
+                  ИС
+                </div>
+                <div>
+                  <strong class="testimonial-card__name">Игорь Соколов</strong>
+                  <span class="testimonial-card__role"
+                    >Основатель детейлинг-центра «Глянец»</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 4 -->
+            <article class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="Оценка 5 из 5">
+                ★★★★★
+              </div>
+              <blockquote class="testimonial-card__quote">
+                «Наконец-то вижу реальную загрузку залов и возвращаемость
+                учеников в одном отчёте. Раньше сводила всё в Excel по выходным,
+                теперь цифры обновляются в телефоне в реальном времени».
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div
+                  class="testimonial-card__avatar"
+                  style="background-color: #f3e8ff; color: #7e22ce"
+                >
+                  МВ
+                </div>
+                <div>
+                  <strong class="testimonial-card__name"
+                    >Марина Васильева</strong
+                  >
+                  <span class="testimonial-card__role"
+                    >Руководитель студии пилатеса «Баланс»</span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="section section--alt" id="contact"></section>
     </main>
 
