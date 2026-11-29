@@ -695,10 +695,244 @@
         </div>
       </section>
 
-      <section class="section section--alt" id="contact"></section>
+      <!-- Форма обратной связи -->
+      <section class="section section--alt" id="contact">
+        <div class="container">
+          <div class="contact-wrapper">
+            <!-- Левая колонка: Оффер и контакты -->
+            <div class="contact-info">
+              <h2 class="section__title">
+                Попробуйте FlowSpace бесплатно 14 дней
+              </h2>
+              <p class="section__subtitle">
+                Оставьте заявку — менеджер проведёт 15-минутную
+                онлайн-демонстрацию, поможет перенести базу клиентов и настроит
+                виджет записи под ваш бизнес.
+              </p>
+
+              <ul class="contact-benefits">
+                <li>
+                  <span class="contact-benefits__icon" aria-hidden="true"
+                    >✓</span
+                  >
+                  <span>Полный доступ ко всем функциям без привязки карты</span>
+                </li>
+                <li>
+                  <span class="contact-benefits__icon" aria-hidden="true"
+                    >✓</span
+                  >
+                  <span
+                    >Бесплатный импорт клиентской базы из Excel или старой
+                    CRM</span
+                  >
+                </li>
+                <li>
+                  <span class="contact-benefits__icon" aria-hidden="true"
+                    >✓</span
+                  >
+                  <span
+                    >Персональная поддержка в Telegram на этапе запуска</span
+                  >
+                </li>
+              </ul>
+
+              <div class="contact-direct">
+                <span class="contact-direct__label"
+                  >Или напишите нам напрямую:</span
+                >
+                <div class="contact-direct__links">
+                  <a
+                    href="mailto:hello@flowspace.ru"
+                    class="contact-direct__link"
+                    >hello@flowspace.ru</a
+                  >
+                  <a href="tel:+78005553535" class="contact-direct__link"
+                    >8 (800) 555-35-35</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Правая колонка: Форма -->
+            <div class="contact-form-card">
+              <form class="contact-form" id="contact-form" novalidate>
+                <div class="form-group">
+                  <label class="form-label" for="user-name">Ваше имя *</label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="user-name"
+                    name="name"
+                    placeholder="Например, Александр"
+                    required
+                    minlength="2"
+                  />
+                  <span class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-contact"
+                    >Телефон или Telegram *</label
+                  >
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="user-contact"
+                    name="contact"
+                    placeholder="+7 (999) 000-00-00 или @username"
+                    required
+                  />
+                  <span class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-plan"
+                    >Интересующий тариф</label
+                  >
+                  <select
+                    class="form-input form-select"
+                    id="user-plan"
+                    name="plan"
+                  >
+                    <option value="Не определился">
+                      Ещё не определился, нужна консультация
+                    </option>
+                    <option value="Старт">
+                      Тариф «Старт» (до 2 сотрудников)
+                    </option>
+                    <option value="Бизнес" selected>
+                      Тариф «Бизнес» (до 10 сотрудников)
+                    </option>
+                    <option value="Сеть">Тариф «Сеть» (сеть филиалов)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-message"
+                    >Сфера бизнеса или вопрос</label
+                  >
+                  <textarea
+                    class="form-input form-textarea"
+                    id="user-message"
+                    name="message"
+                    rows="3"
+                    placeholder="Например: салон красоты, 5 мастеров, хотим онлайн-запись и оплату по СБП"
+                  ></textarea>
+                </div>
+
+                <div class="form-group form-group--checkbox">
+                  <label class="checkbox-label">
+                    <input
+                      type="checkbox"
+                      id="user-consent"
+                      name="consent"
+                      required
+                      checked
+                    />
+                    <span
+                      >Я согласен с
+                      <a href="#footer">политикой конфиденциальности</a> и
+                      обработкой персональных данных</span
+                    >
+                  </label>
+                  <span class="form-error" aria-live="polite"></span>
+                </div>
+
+                <button
+                  class="btn btn--primary contact-form__submit"
+                  type="submit"
+                  id="submit-btn"
+                >
+                  Получить доступ на 14 дней
+                </button>
+
+                <!-- Сообщение об успешной отправке -->
+                <div
+                  class="form-success"
+                  id="form-success"
+                  role="status"
+                  hidden
+                >
+                  <div class="form-success__icon">🎉</div>
+                  <div>
+                    <strong>Заявка успешно отправлена!</strong>
+                    <p>
+                      Мы свяжемся с вами в течение 15 минут в рабочее время.
+                    </p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="footer" id="footer"></footer>
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="#" class="logo" aria-label="FlowSpace — На главную">
+              <svg
+                class="logo__icon"
+                width="28"
+                height="28"
+                viewBox="0 0 28 28"
+                fill="none"
+                aria-hidden="true"
+              >
+                <rect width="28" height="28" rx="8" fill="#2563EB" />
+                <path
+                  d="M8 14.5L12 18.5L20 10.5"
+                  stroke="white"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="logo__text">FlowSpace</span>
+            </a>
+            <p class="footer__tagline">
+              Облачная система онлайн-записи, CRM и финансовой аналитики для
+              современного малого бизнеса.
+            </p>
+          </div>
+
+          <div class="footer__nav">
+            <div class="footer__col">
+              <h3 class="footer__heading">Продукт</h3>
+              <ul class="footer__list">
+                <li><a href="#features">Преимущества</a></li>
+                <li><a href="#pricing">Тарифы</a></li>
+                <li><a href="#testimonials">Отзывы клиентов</a></li>
+                <li><a href="#contact">Демо-доступ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3 class="footer__heading">Поддержка</h3>
+              <ul class="footer__list">
+                <li><a href="#contact">База знаний</a></li>
+                <li><a href="#contact">Перенос базы из другой CRM</a></li>
+                <li><a href="#contact">API для разработчиков</a></li>
+                <li>
+                  <a href="mailto:hello@flowspace.ru">hello@flowspace.ru</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">&copy; 2026 FlowSpace. Все права защищены.</p>
+          <div class="footer__legal">
+            <a href="#footer">Политика конфиденциальности</a>
+            <a href="#footer">Договор оферты</a>
+          </div>
+        </div>
+      </div>
+    </footer>
 
     <script type="module" src="js/main.js"></script>
   </body>
