@@ -921,6 +921,7 @@
 .form-textarea {
   resize: vertical;
   min-height: 5.5rem;
+  max-height: 15rem;
 }
 
 .form-error {
